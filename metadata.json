@@ -1,0 +1,6 @@
+{
+  "name": "WARSI GARMENTS",
+  "description": "Modern Style. Everyday Confidence. Premium Western fashion — men's and women's jeans and shirts across Pakistan with Cash on Delivery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
